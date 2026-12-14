@@ -1,10 +1,11 @@
-- 👋 Hi, I’m Ethan
-- 👀 I’m interested in mathematical statistics and data science
-- 🌱 I’m currently doing my Masters in Math Stats at the University of Pretoria
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: I have a knack for crafting puns and enjoy reading fantasy novels in my free time.
+### Hi, I'm Ethan 👋
 
-<!---
-ethanjohlsmith/ethanjohlsmith is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a statistician and data scientist from Pretoria, South Africa, with a background in mathematical statistics and econometrics. I'm finishing my MSc in Advanced Data Analytics at the University of Pretoria.
+
+I enjoy getting to the bottom of *why* a method works and figuring out where it works best. That curiosity has taken me through time-series forecasting, Bayesian spatial modelling, circular regression and machine learning. I also love explaining statistics clearly, whether to students, researchers or business teams.
+
+Right now I'm looking for an industry role where I can keep growing as a data scientist and learn to take models from development into production.
+
+Outside of work, I have a knack for puns and I'm usually reading a fantasy novel.
+
+[LinkedIn](https://www.linkedin.com/in/ethan-j%C3%B6hl-smith) · he/him
