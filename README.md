@@ -6,6 +6,4 @@ I enjoy getting to the bottom of *why* a method works and figuring out where it 
 
 Right now I'm looking for an industry role where I can keep growing as a data scientist and learn to take models from development into production.
 
-Outside of work, I have a knack for puns and I'm usually reading a fantasy novel.
-
-Pronouns: he/him
+Outside of work, I'm usually reading a fantasy novel.
