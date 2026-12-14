@@ -8,4 +8,4 @@ Right now I'm looking for an industry role where I can keep growing as a data sc
 
 Outside of work, I have a knack for puns and I'm usually reading a fantasy novel.
 
-[LinkedIn](https://www.linkedin.com/in/ethan-j%C3%B6hl-smith) · he/him
+Pronouns: he/him
